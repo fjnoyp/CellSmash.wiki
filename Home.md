@@ -15,8 +15,8 @@ All living cells in the game are an instance of entity.js.  entity_mixins.js spe
 Creature behavior is solely determined by move strategy.  Game.CellMoveStrategies is a global object that stores all move behaviors.  All attached objects return moveDeltas which are objects with an x and y attribute that specifies what offset the cell should take.  Adding new behaviors is easy, here is an example of one: 
 
 
-  "RandomSweep": {
-        getMoveDeltas: function () {
+   "RandomSweep": {
+         getMoveDeltas: function () {
             if (!this.targetPos) {
                 this.targetPos = this.getMap().getRandomWalkableLocation();
             }
