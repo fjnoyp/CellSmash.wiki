@@ -1,5 +1,7 @@
 Welcome to the Celldom wiki!
 
+### Raw game url : https://rawgit.com/fjnoyp/CellSmash/master/index.html
+
 # Basic Game Overview 
 
 In Celldom you control a group of cells in a dangerous cell eat cell world.  You move a avatar cell which the other cells flock towards.  Movement is done with WASD.  Your cells can move into different formations with the qert keys.  
